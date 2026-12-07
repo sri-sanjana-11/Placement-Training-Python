@@ -1,0 +1,11 @@
+RegNo= input("Enter Reg.No:")
+Name= input("Enter the Name:")
+Dept= input("Enter the Department:")
+S1= int(input("S1:"))
+S2= int(input("S2:"))
+S3= int(input("S3:"))
+S4= int(input("S4:"))
+S5= int(input("S5:"))
+print("Total:", S1+S2+S3+S4+S5)
+print("Average:", (S1+S2+S3+S4+S5)/5)
+

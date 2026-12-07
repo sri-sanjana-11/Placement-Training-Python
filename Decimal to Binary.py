@@ -1,0 +1,12 @@
+#System Conversions
+a= int(input("Enter a value:"))
+b= int(input("Enter b value:"))
+print("Binary of a",bin(a)[2:])
+print("Binary of a ",bin(b)[2:])
+print("Octal of a:", oct(a)[2:])
+print("Octal of b:", oct(b)[2:])
+print("Hexa of a:", hex(a)[2:].Upper())
+print("Hexa of b:", hex(a)[2:])
+print("And:", a&b)
+print("OR:", a|b)
+print("XOR:", a^b)
